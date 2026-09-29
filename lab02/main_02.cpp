@@ -26,7 +26,7 @@ int main() {
     cout << "Tavolsag pp1 es pp2 kozott: " << distance(*pp1, *pp2) << endl << endl;
     cout << "A pp1, pp2, pp3, pp4 pontok egy negyzetet alkotnak? " << isSquare(*pp1, *pp2, *pp3, *pp4) << endl << endl;
     cout<< "A Filebol kiolvasott pontok negyzetet alkotnak?" << endl;
-    testIsSquare("../lab02/points.txt");
+    testIsSquare("points.txt");
     cout << endl;
     cout << "10 random pontbol allo tomb: " << endl;
     Point* pointsArray = createArray(10);
